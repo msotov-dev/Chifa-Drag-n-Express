@@ -1,0 +1,22 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>QR WhatsApp</title>
+</head>
+<body>
+  <!-- Cambia numero y mensaje -->
+  <script>
+    //095 999 9118
+    const numero = "593959999118";
+    const mensaje = "Hola quiero info"; // texto normal
+    const encoded = encodeURIComponent(mensaje);
+    const url = `https://wa.me/${numero}?text=${encoded}`;
+    // URL del servicio que genera el QR
+    const qrSrc = `https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=${encodeURIComponent(url)}`;
+    document.write(`<h3>Escanea para abrir WhatsApp</h3>
+      <p><img src="${qrSrc}" alt="QR WhatsApp"></p>
+      <p>Enlace: <a href="${url}" target="_blank">${url}</a></p>`);
+  </script>
+</body>
+</html>

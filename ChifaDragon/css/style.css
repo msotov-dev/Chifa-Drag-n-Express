@@ -1,0 +1,164 @@
+:root {
+    --rojo: #b71c1c;
+    --dorado: #d4a017;
+    --negro: #1a1a1a;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #fafafa;
+    color: #333;
+}
+
+/* NAVBAR */
+nav {
+    background: var(--rojo);
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+}
+
+nav .logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    font-weight: 600;
+    color: var(--dorado);
+}
+
+/* HEADER */
+header {
+    background: url('../img/header.jpg') center/cover no-repeat;
+    height: 420px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    flex-direction: column;
+    text-shadow: 0 4px 10px black;
+    padding: 20px;
+}
+
+header h1 {
+    font-size: 60px;
+    margin: 0;
+    font-family: 'Playfair Display', serif;
+    color: var(--dorado);
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 24px;
+}
+
+section {
+    padding: 60px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    text-align: center;
+    color: var(--rojo);
+    margin-bottom: 30px;
+}
+
+/* MENÚ */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 25px;
+}
+
+.menu-card {
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+.menu-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.menu-info {
+    padding: 15px;
+}
+
+.menu-info h3 {
+    margin: 0;
+    font-size: 22px;
+}
+
+.price {
+    margin-top: 5px;
+    font-weight: bold;
+    color: var(--rojo);
+    font-size: 22px;
+}
+
+/* HORARIOS */
+.schedule {
+    font-size: 20px;
+    text-align: center;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.qr-container {
+    text-align: center;
+}
+
+.qr-container img {
+    width: 180px;
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* MAPA */
+.map {
+    margin-top: 30px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* BOTON WHATSAPP */
+.whatsapp-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25d366;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 18px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.3);
+}
+
+/* FOOTER */
+footer {
+    background: var(--negro);
+    color: #eee;
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
+}
